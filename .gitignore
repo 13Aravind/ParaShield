@@ -1,0 +1,32 @@
+﻿# =====================
+# Node / JS
+# =====================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# =====================
+# Environment variables
+# =====================
+.env
+.env.*
+
+# =====================
+# Build outputs
+# =====================
+dist/
+build/
+
+# =====================
+# Python / ML
+# =====================
+__pycache__/
+*.pyc
+.venv/
+
+# =====================
+# OS / Editor files
+# =====================
+.vscode/
+desktop.ini
+.DS_Store
